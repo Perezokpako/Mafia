@@ -1,0 +1,8 @@
+
+{
+  "name": "Mafia AI Narrator",
+  "description": "A high-stakes social deduction game for 5-10 players where an AI Narrator guides you through mystery, deception, and strategy.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
